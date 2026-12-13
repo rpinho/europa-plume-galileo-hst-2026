@@ -1,0 +1,46 @@
+{
+  "A1_targeting_bias": {
+    "n_trials": 300,
+    "naive_rayleigh_fpr_05": 0.7166666666666667,
+    "conditioned_bf10_fpr": 0.0
+  },
+  "A2_simpson_campaign_confounding": {
+    "n_trials": 200,
+    "unstratified_perm_fpr_05": 0.43,
+    "campaign_stratified_perm_fpr_05": 0.025
+  },
+  "A3_A4_red_noise_and_smoothing": {
+    "n_trials": 100,
+    "whitened_boxcar10s_median": 4.08833783956071,
+    "whitened_boxcar10s_99": 5.3645663639845775,
+    "naive_unwhitened_median": 7.948429797392997,
+    "naive_unwhitened_99": 11.593093770688192,
+    "buggy_gaussian_ar1_median": 9.161685078554436,
+    "buggy_gaussian_ar1_99": 13.53011856840663
+  },
+  "A5_huber_vs_ols_dipole": {
+    "n_trials": 100,
+    "huber_median_dipole_err_nt_re3": 24.858926497934014,
+    "ols_median_dipole_err_nt_re3": 59.72361189620969,
+    "huber_wins_fraction": 1.0
+  },
+  "A6_A7_limb_lee_and_heavy_tails": {
+    "gaussian_p_local_3sig": 0.0013498980316301035,
+    "gaussian_p_global_3sig": 0.05706666666666667,
+    "gaussian_n_eff": 42.27479804363769,
+    "gaussian_z_crit_05": 3.0421220622311993,
+    "student_t5_fpr_at_gaussian_z05": 0.099,
+    "student_t5_fpr_at_3sig": 0.10776666666666666,
+    "spatial_coinc_2_within_20deg": 0.11176,
+    "spatial_coinc_3_within_20deg": 0.00906
+  },
+  "A8_threshold_inhomogeneity": {
+    "true_p_active": 0.4,
+    "true_mu_log10_mass": 3.1,
+    "expected_rate_high_thr_2500t": 0.09127247827091517,
+    "expected_rate_low_thr_800t": 0.27549501441901886,
+    "naive_pooled_duty_estimate": 0.2,
+    "hierarchical_post_p_active_mean": 0.3334363261876518,
+    "hierarchical_post_mu_mean": 3.2902460470274666
+  }
+}

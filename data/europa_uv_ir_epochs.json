@@ -1,0 +1,45 @@
+{
+  "sources": [
+    "Roth et al. 2014, Science 343, 171 & PNAS 111, E5123 (HST/STIS UV auroral limb)",
+    "Sparks et al. 2016, ApJ 829, 121 Table 1 (arXiv:1609.08215) & Sparks et al. 2017, ApJL 839, L18 Table 1 (arXiv:1704.04283)",
+    "Paganini et al. 2020, Nature Astronomy 4, 266 Table 2 (NASA NTRS 20200000711, 17 KL-band Keck/NIRSPEC nights)"
+  ],
+  "epochs": [
+    {"date": "1999-10-05", "campaign": "Roth_STIS_UV", "ta_deg": 15.0, "detected": 0, "mass_thr_tonnes": 2000.0, "search_type": "limb_uv"},
+    {"date": "2012-11-08", "campaign": "Roth_STIS_UV", "ta_deg": 32.0, "detected": 0, "mass_thr_tonnes": 2000.0, "search_type": "limb_uv"},
+    {"date": "2012-12-30", "campaign": "Roth_STIS_UV", "ta_deg": 204.0, "detected": 1, "mass_thr_tonnes": 2000.0, "search_type": "limb_uv"},
+    {"date": "2014-01-22", "campaign": "Roth_STIS_UV", "ta_deg": 206.0, "detected": 0, "mass_thr_tonnes": 2000.0, "search_type": "limb_uv"},
+    {"date": "2014-02-02", "campaign": "Roth_STIS_UV", "ta_deg": 222.0, "detected": 0, "mass_thr_tonnes": 2000.0, "search_type": "limb_uv"},
+
+    {"date": "2013-12-22", "campaign": "Sparks_STIS_Transit", "ta_deg": 238.91, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-01-26", "campaign": "Sparks_STIS_Transit", "ta_deg": 260.08, "detected": 1, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-03-17", "campaign": "Sparks_STIS_Transit", "ta_deg": 296.83, "detected": 1, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-03-24", "campaign": "Sparks_STIS_Transit", "ta_deg": 295.03, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-04-04", "campaign": "Sparks_STIS_Transit", "ta_deg": 310.31, "detected": 1, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-04-14", "campaign": "Sparks_STIS_Transit", "ta_deg": 316.94, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-04-22", "campaign": "Sparks_STIS_Transit", "ta_deg": 323.85, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2014-05-02", "campaign": "Sparks_STIS_Transit", "ta_deg": 328.72, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2015-01-06", "campaign": "Sparks_STIS_Transit", "ta_deg": 194.46, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2015-03-04", "campaign": "Sparks_STIS_Transit", "ta_deg": 227.08, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2016-02-22", "campaign": "Sparks_STIS_Transit", "ta_deg": 167.0, "detected": 1, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+    {"date": "2016-03-04", "campaign": "Sparks_STIS_Transit", "ta_deg": 169.0, "detected": 0, "mass_thr_tonnes": 1800.0, "search_type": "limb_uv"},
+
+    {"date": "2016-02-03", "campaign": "Paganini_Keck_IR", "ta_deg": 355.0, "detected": 0, "mass_thr_tonnes": 4786.0, "search_type": "disk_ir"},
+    {"date": "2016-02-05", "campaign": "Paganini_Keck_IR", "ta_deg": 202.5, "detected": 0, "mass_thr_tonnes": 2782.0, "search_type": "disk_ir"},
+    {"date": "2016-02-10", "campaign": "Paganini_Keck_IR", "ta_deg": 352.5, "detected": 0, "mass_thr_tonnes": 3410.0, "search_type": "disk_ir"},
+    {"date": "2016-02-12", "campaign": "Paganini_Keck_IR", "ta_deg": 194.5, "detected": 0, "mass_thr_tonnes": 3261.0, "search_type": "disk_ir"},
+    {"date": "2016-02-19", "campaign": "Paganini_Keck_IR", "ta_deg": 187.0, "detected": 0, "mass_thr_tonnes": 1855.0, "search_type": "disk_ir"},
+    {"date": "2016-02-27", "campaign": "Paganini_Keck_IR", "ta_deg": 284.5, "detected": 0, "mass_thr_tonnes": 1735.0, "search_type": "disk_ir"},
+    {"date": "2016-04-12", "campaign": "Paganini_Keck_IR", "ta_deg": 181.0, "detected": 0, "mass_thr_tonnes": 2274.0, "search_type": "disk_ir"},
+    {"date": "2016-04-19", "campaign": "Paganini_Keck_IR", "ta_deg": 177.5, "detected": 0, "mass_thr_tonnes": 3201.0, "search_type": "disk_ir"},
+    {"date": "2016-04-26", "campaign": "Paganini_Keck_IR", "ta_deg": 167.5, "detected": 1, "mass_thr_tonnes": 1974.0, "search_type": "disk_ir"},
+    {"date": "2016-04-29", "campaign": "Paganini_Keck_IR", "ta_deg": 117.5, "detected": 0, "mass_thr_tonnes": 4487.0, "search_type": "disk_ir"},
+    {"date": "2017-02-11", "campaign": "Paganini_Keck_IR", "ta_deg": 23.5, "detected": 0, "mass_thr_tonnes": 4487.0, "search_type": "disk_ir"},
+    {"date": "2017-02-17", "campaign": "Paganini_Keck_IR", "ta_deg": 270.0, "detected": 0, "mass_thr_tonnes": 6880.0, "search_type": "disk_ir"},
+    {"date": "2017-03-05", "campaign": "Paganini_Keck_IR", "ta_deg": 110.0, "detected": 0, "mass_thr_tonnes": 4906.0, "search_type": "disk_ir"},
+    {"date": "2017-03-12", "campaign": "Paganini_Keck_IR", "ta_deg": 100.5, "detected": 0, "mass_thr_tonnes": 3650.0, "search_type": "disk_ir"},
+    {"date": "2017-03-19", "campaign": "Paganini_Keck_IR", "ta_deg": 95.5, "detected": 0, "mass_thr_tonnes": 5624.0, "search_type": "disk_ir"},
+    {"date": "2017-03-22", "campaign": "Paganini_Keck_IR", "ta_deg": 51.0, "detected": 0, "mass_thr_tonnes": 6521.0, "search_type": "disk_ir"},
+    {"date": "2017-05-07", "campaign": "Paganini_Keck_IR", "ta_deg": 37.0, "detected": 0, "mass_thr_tonnes": 3620.0, "search_type": "disk_ir"}
+  ]
+}

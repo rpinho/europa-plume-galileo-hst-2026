@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this reanalysis, code, or data bundle, please cite it as below."
+title: "Europa Water-Vapor Plume Claims: Blind Multi-Model Reanalysis of Galileo MAG and HST/Keck Observations"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+date-released: "2026-12-13"
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/europa-plume-galileo-hst-2026"
+abstract: >-
+  Pre-registered, blind clean-room reanalysis of Europa water-vapor plume claims
+  across 7 raw NASA PDS Galileo magnetometer flybys (E12, E26, and 5 control flybys)
+  and 34 published HST/STIS and Keck/NIRSPEC UV/IR epochs using three independent
+  statistical models. Directed by Ricardo Pinho; analysis and independent blind
+  CLEAN_ROOM refereeing performed by AI agents; numbers reproduced bit-for-bit from
+  a fresh clone. Not externally peer-reviewed.
+keywords:
+  - Europa
+  - cryovolcanism
+  - plumes
+  - Galileo magnetometer
+  - Hubble Space Telescope
+  - Bayesian statistics
+  - reproducible research

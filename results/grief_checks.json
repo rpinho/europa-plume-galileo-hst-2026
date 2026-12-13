@@ -1,0 +1,44 @@
+{
+  "G1_altitude_confounding": {
+    "control_powerlaw_slope_r": 0.34233161493510134,
+    "e12_ca_r_re": 1.1320374946877374,
+    "e12_extrapolated_ionosphere_delta_b_nt": 7.545290892226199,
+    "e12_observed_delta_b_nt": 77.85854393975552,
+    "e12_excess_ratio": 10.318826013715656,
+    "e26_ca_r_re": 1.223333397018981,
+    "e26_extrapolated_ionosphere_delta_b_nt": 7.748311871849812,
+    "e26_observed_delta_b_nt": 44.38185253088188,
+    "e26_excess_ratio": 5.727938325782215
+  },
+  "G2_e12_saturation_lowfreq_only": {
+    "E12_TARGET": {
+      "exact_spin_bin_19p2s_z_wh": 132.66171447620118,
+      "exact_spin_bin_19p2s_delta_b_nt": 73.97828316229806,
+      "tau_ge_48s_z_wh": 70.07162775345374,
+      "tau_ge_48s_delta_b_nt": 92.87962751651365,
+      "tau_ge_96s_z_wh": 33.683971046879954,
+      "tau_ge_96s_delta_b_nt": 86.77276039905475
+    },
+    "E26_TARGET": {
+      "exact_spin_bin_19p2s_z_wh": 178.32523407461457,
+      "exact_spin_bin_19p2s_delta_b_nt": 37.86585845973707,
+      "tau_ge_48s_z_wh": 72.6291567259282,
+      "tau_ge_48s_delta_b_nt": 31.80278760492801,
+      "tau_ge_96s_z_wh": 72.6291567259282,
+      "tau_ge_96s_delta_b_nt": 31.80278760492801
+    }
+  },
+  "G3_model_a_sensitivity": {
+    "plus_paganini_mband_bf_apo_0": 0.6967770099639194,
+    "plus_paganini_mband_perm_p_strat": 0.1757648470305939,
+    "plus_galileo_e12_e26_bf_apo_0": 1.1244368363458912,
+    "plus_galileo_e12_e26_perm_p_strat": 0.1915616876624675
+  },
+  "G4_file_drawer_and_no_sparks": {
+    "file_drawer_plus15_gaussian_bf": 105.25853135573618,
+    "file_drawer_plus15_heavy_t5_bf": 5.57460333597462,
+    "file_drawer_plus15_post_p_active_t5": 0.24259860823143067,
+    "no_sparks_roth_paganini_gaussian_bf": 25.20832084043809,
+    "no_sparks_roth_paganini_heavy_t5_bf": 5.248355008253116
+  }
+}

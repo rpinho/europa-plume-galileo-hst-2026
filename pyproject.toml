@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "europa-plume"
+version = "0.1.0"
+description = "Blind multi-model reanalysis of Europa water-vapor plume claims"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "requests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
