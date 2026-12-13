@@ -1,5 +1,7 @@
 # Europa Water-Vapor Plume Claims: Blind Multi-Model Reanalysis of Galileo MAG and HST/Keck Observations (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159372.svg)](https://doi.org/10.5281/zenodo.25159372)
+
 A frozen, pre-registered, three-model reanalysis of the public evidence for water-vapor plumes on Jupiter's moon Europa, combining **7 raw NASA PDS Galileo magnetometer flybys** (`GO-J-MAG-3-RDR-HIGHRES-V1.0`: target flybys E12 & E26 plus physical control flybys E04, E11, E14, E15, E19) and **34 published HST/STIS and Keck/NIRSPEC UV/IR epochs** (Roth et al. 2014; Sparks et al. 2016, 2017; Paganini et al. 2020).
 
 > **AI-Assistance & Peer-Review Disclosure**: Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
@@ -88,6 +90,14 @@ python scripts/run_controls.py
 
 - **Galileo Magnetometer (MAG)**: NASA Planetary Data System (PDS) Planetary Plasma Interactions (PPI) Node, dataset `GO-J-MAG-3-RDR-HIGHRES-V1.0` (Kivelson et al., UCLA IGPP).
 - **UV/IR Europa Plume Epochs**: Transcribed from published tables in Roth et al. (2014, *Science* 343, 171; *PNAS* 111, E5123), Sparks et al. (2016, *ApJ* 829, 121; 2017, *ApJL* 839, L18), and Paganini et al. (2020, *Nature Astronomy* 4, 266). See [`GRIEF.md`](GRIEF.md) Grief 6 for scope and ephemeris transcription disclosure.
+
+---
+
+## Citation
+
+If you use this reanalysis, code, or bundled data, please cite:
+
+> Pinho, R. (2026). *Europa Water-Vapor Plume Claims: Blind Multi-Model Reanalysis of Galileo MAG and HST/Keck Observations* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25159372 (Concept DOI: https://doi.org/10.5281/zenodo.25159371; ORCID: `0009-0006-2744-2599`).
 
 ---
 

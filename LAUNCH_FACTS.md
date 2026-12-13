@@ -1,6 +1,7 @@
 # LAUNCH_FACTS.md — Verified Release Facts & Receipts
 
 - **Repository**: `https://github.com/rpinho/europa-plume-galileo-hst-2026`
+- **Zenodo DOI**: `https://doi.org/10.5281/zenodo.25159372` (Concept DOI: `https://doi.org/10.5281/zenodo.25159371`, Record: `https://zenodo.org/records/25159372`)
 - **Author**: Ricardo Pinho (ORCID `0009-0006-2744-2599`)
 - **Disclosure**: Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Referee Status**: Blind `CLEAN_ROOM` R2 **`VERDICT: ACCEPT`** (`REFEREE_R2.md`), 11/11 pytest regression tests passing, bit-for-bit `diff -u` match on `results/unblinded_summary.json` and `results/grief_checks.json`.
